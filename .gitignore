@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Raw MovieLens archive and source files
+ml-1m.zip
+ml-1m/
+movies.dat
+users.dat
+ratings.dat
+
+# Generated import files
+import/*.csv
+
+# Screenshots are included only in the LMS zip archive, not in GitHub
+screenshots/
